@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+websockets
+deepgram-sdk
+elevenlabs
+langchain-groq
+langgraph
+langchain-core
+pydantic
